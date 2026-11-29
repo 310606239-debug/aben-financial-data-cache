@@ -12,18 +12,18 @@
     "sec-edgar",
     "yfinance"
   ],
-  "fetched_at": "2026-11-22T12:54:56.863000+00:00",
+  "fetched_at": "2026-11-29T13:44:31.772799+00:00",
   "market_data": {
     "as_of": "2026-11-27",
     "price": 165.14999389648438,
-    "shares_outstanding": 191128182,
-    "shares_source": "yfinance.fast_info",
-    "shares_kind": "current_shares_outstanding",
-    "shares_refreshed_at": "2026-11-28T04:18:34.227889+00:00",
-    "market_cap": 31564818090.746155,
+    "shares_outstanding": 192124666,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-11-29T13:44:27.249688+00:00",
+    "market_cap": 31729387417.2641,
     "cash_and_short_term_investments": 9977000000,
     "total_debt": 4472000000,
-    "enterprise_value": 26059818090.746155
+    "enterprise_value": 26224387417.2641
   },
   "ttm": {
     "revenue": null,
@@ -39,14 +39,14 @@
   },
   "valuation_bases": {
     "revenue": {
-      "value": 15912000000,
-      "period": "2025-09-30",
-      "per_share": 82.82122400670822
+      "value": 17539000000,
+      "period": "2026-09-30",
+      "per_share": 91.28968375148665
     },
     "earnings": {
-      "value": 2135000000,
-      "period": "2025-09-30",
-      "per_share": 11.112576247757797
+      "value": 2368000000,
+      "period": "2026-09-30",
+      "per_share": 12.325330470581013
     },
     "free_cash_flow": {
       "value": 1442000000,
@@ -57,21 +57,21 @@
   "annual": [
     {
       "fiscal_year": "2026-09-30",
-      "source": "yfinance",
-      "revenue": null,
-      "net_income": null,
+      "source": "sec-edgar",
+      "revenue": 17539000000,
+      "net_income": 2368000000,
       "diluted_eps": 11.91,
       "diluted_shares": 198300000,
-      "operating_cash_flow": null,
-      "capital_expenditure": null,
-      "free_cash_flow": null,
-      "revenue_per_share": null,
-      "free_cash_flow_per_share": null,
-      "net_margin": null,
-      "cash_conversion": null,
+      "operating_cash_flow": 2612000000,
+      "capital_expenditure": -232000000,
+      "free_cash_flow": 2380000000,
+      "revenue_per_share": 88.4467977811397,
+      "free_cash_flow_per_share": 12.00201714573878,
+      "net_margin": 0.13501339871144308,
+      "cash_conversion": 1.0050675675675675,
       "year_end_price": 158.02000427246094,
       "price_to_earnings": 13.267842508183119,
-      "price_to_fcf": null
+      "price_to_fcf": 13.1661205240458
     },
     {
       "fiscal_year": "2025-09-30",
@@ -419,36 +419,36 @@
     },
     "growth": {
       "revenue": {
-        "1y": 0.06627353749246123,
-        "3y": 0.1205889185434359,
-        "5y": 0.14267258577581754,
-        "10y": 0.11600371987704583
+        "1y": 0.10224987430869792,
+        "3y": 0.10520524866447767,
+        "5y": 0.12094998298907833,
+        "10y": 0.12252950285031483
       },
       "earnings": {
-        "1y": 0.03239845261121865,
-        "3y": 0.12262888723348087,
-        "5y": 0.2115153334922788,
-        "10y": 0.1557324467788863
+        "1y": 0.10913348946135826,
+        "3y": 0.10839367461184812,
+        "5y": 0.11036254951549607,
+        "10y": 0.16161945769832187
       },
       "free_cash_flow": {
-        "1y": 0.15179487179487183,
+        "1y": 0.05966162065894931,
         "3y": null,
-        "5y": -0.1067263492129793,
-        "10y": 0.1053951060871332
+        "5y": -0.18386375604132654,
+        "10y": null
       }
     },
     "averages": {
       "net_margin": {
-        "1y": 0.134175465057818,
-        "3y": 0.1355350333168103,
-        "5y": 0.13632492317677844,
-        "10y": 0.12186330461755943
+        "1y": 0.13501339871144308,
+        "3y": 0.1359222992255508,
+        "5y": 0.13501276941755344,
+        "10y": 0.12577691591189327
       },
       "cash_conversion": {
-        "1y": 1.051990632318501,
-        "3y": -0.04175111426593814,
-        "5y": 0.9094232671089161,
-        "10y": 0.8866145035453844
+        "1y": 1.0050675675675675,
+        "3y": 0.9999994128569294,
+        "5y": 0.17344462096455365,
+        "10y": 1.1184239900650577
       },
       "price_to_earnings": {
         "1y": 13.267842508183119,
@@ -457,10 +457,10 @@
         "10y": 13.098572922036402
       },
       "price_to_fcf": {
-        "1y": 15.876741434098989,
-        "3y": 7.767017856778613,
-        "5y": -218.70409693528592,
-        "10y": -108.59469627848674
+        "1y": 13.1661205240458,
+        "3y": 14.125100619489894,
+        "5y": -216.66389080528847,
+        "10y": -106.4712271874542
       }
     }
   },
@@ -490,6 +490,5 @@
   },
   "data_quality": {
     "warnings": []
-  },
-  "price_refreshed_at": "2026-11-28T04:18:34.227896+00:00"
+  }
 }

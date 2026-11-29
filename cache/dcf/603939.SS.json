@@ -13,14 +13,14 @@
   "sources": [
     "yfinance"
   ],
-  "fetched_at": "2026-11-22T12:43:16.719444+00:00",
+  "fetched_at": "2026-11-29T13:32:07.170157+00:00",
   "market_data": {
     "as_of": "2026-11-27",
     "price": 25.75,
     "shares_outstanding": 1212392486,
-    "shares_source": "yfinance.fast_info",
-    "shares_kind": "current_shares_outstanding",
-    "shares_refreshed_at": "2026-11-28T04:15:42.422556+00:00",
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-11-29T13:32:07.170168+00:00",
     "market_cap": 31219106514.5,
     "cash_and_short_term_investments": 9548648239.26,
     "total_debt": 4079678058.14,
@@ -106,9 +106,9 @@
       "free_cash_flow_per_share": 3.218210415557028,
       "net_margin": 0.06250977552453843,
       "cash_conversion": 2.750607192355215,
-      "year_end_price": 40.040000915527344,
-      "price_to_earnings": 34.22222300472423,
-      "price_to_fcf": 12.441697634800853
+      "year_end_price": 33.36666488647461,
+      "price_to_earnings": 28.518516996986847,
+      "price_to_fcf": 10.36808057210246
     },
     {
       "fiscal_year": "2022-12-31",
@@ -124,9 +124,9 @@
       "free_cash_flow_per_share": 2.751239261269932,
       "net_margin": 0.0634524752604433,
       "cash_conversion": 2.641189690365625,
-      "year_end_price": 45.599998474121094,
-      "price_to_earnings": 43.775984526841206,
-      "price_to_fcf": 16.574348554866436
+      "year_end_price": 38,
+      "price_to_earnings": 36.47998832640374,
+      "price_to_fcf": 13.811957591234632
     }
   ],
   "historical_metrics": {
@@ -179,13 +179,13 @@
       },
       "price_to_earnings": {
         "1y": 15.970587730407713,
-        "3y": 23.217495825895217,
+        "3y": 21.316260489982756,
         "5y": null,
         "10y": null
       },
       "price_to_fcf": {
         "1y": 8.830856569384162,
-        "3y": 9.892869213888005,
+        "3y": 9.201663526321875,
         "5y": null,
         "10y": null
       }
@@ -219,6 +219,5 @@
     "warnings": [
       "fewer than 5 annual financial periods are available"
     ]
-  },
-  "price_refreshed_at": "2026-11-28T04:15:42.422563+00:00"
+  }
 }

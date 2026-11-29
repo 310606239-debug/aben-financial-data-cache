@@ -12,46 +12,46 @@
     "sec-edgar",
     "yfinance"
   ],
-  "fetched_at": "2026-11-22T12:43:27.127248+00:00",
+  "fetched_at": "2026-11-29T13:32:47.771305+00:00",
   "market_data": {
     "as_of": "2026-11-27",
     "price": 362.1499938964844,
-    "shares_outstanding": 997852247,
-    "shares_source": "yfinance.fast_info",
-    "shares_kind": "current_shares_outstanding",
-    "shares_refreshed_at": "2026-11-28T04:18:03.405785+00:00",
-    "market_cap": 361372185160.6432,
-    "cash_and_short_term_investments": 2085000000,
-    "total_debt": 62567000000,
-    "enterprise_value": 421854185160.6432
+    "shares_outstanding": 998000000,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-11-29T13:32:39.291283+00:00",
+    "market_cap": 361425693908.6914,
+    "cash_and_short_term_investments": 1968000000,
+    "total_debt": 61971000000,
+    "enterprise_value": 421428693908.6914
   },
   "ttm": {
-    "revenue": null,
-    "net_income": null,
+    "revenue": 171222000000,
+    "net_income": 14339000000,
     "diluted_eps": 14.389999999999999,
-    "free_cash_flow": 15099000000,
-    "operating_cash_flow": 18779000000,
-    "capital_expenditure": -3680000000,
-    "revenue_per_share": null,
-    "free_cash_flow_per_share": 15.129258517034069,
-    "net_margin": null,
-    "cash_conversion": null
+    "free_cash_flow": 15106000000,
+    "operating_cash_flow": 18843000000,
+    "capital_expenditure": -3737000000,
+    "revenue_per_share": 171.56513026052104,
+    "free_cash_flow_per_share": 15.136272545090181,
+    "net_margin": 0.08374507948744904,
+    "cash_conversion": 1.0534904805077063
   },
   "valuation_bases": {
     "revenue": {
-      "value": 164683000000,
-      "period": "2026-02-01",
-      "per_share": 165.0130260521042
+      "value": 171222000000,
+      "period": "ttm",
+      "per_share": 171.56513026052104
     },
     "earnings": {
-      "value": 14156000000,
-      "period": "2026-02-01",
-      "per_share": 14.18436873747495
+      "value": 14339000000,
+      "period": "ttm",
+      "per_share": 14.389999999999999
     },
     "free_cash_flow": {
-      "value": 15099000000,
+      "value": 15106000000,
       "period": "ttm",
-      "per_share": 15.129258517034069
+      "per_share": 15.136272545090181
     }
   },
   "annual": [
@@ -450,6 +450,5 @@
   },
   "data_quality": {
     "warnings": []
-  },
-  "price_refreshed_at": "2026-11-28T04:18:03.405791+00:00"
+  }
 }
