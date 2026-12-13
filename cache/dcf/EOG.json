@@ -12,30 +12,30 @@
     "sec-edgar",
     "yfinance"
   ],
-  "fetched_at": "2026-11-29T13:47:44.376488+00:00",
+  "fetched_at": "2026-12-13T19:29:19.317234+00:00",
   "market_data": {
     "as_of": "2026-12-11",
-    "price": 140.0,
-    "shares_outstanding": 518484224,
-    "shares_source": "yfinance.fast_info",
-    "shares_kind": "current_shares_outstanding",
-    "shares_refreshed_at": "2026-12-12T12:05:29.856966+00:00",
-    "market_cap": 72587791360.0,
+    "price": 140,
+    "shares_outstanding": 519936013,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-12-13T19:29:07.925919+00:00",
+    "market_cap": 72791041820,
     "cash_and_short_term_investments": 5747000000,
     "total_debt": 8262000000,
-    "enterprise_value": 75102791360.0
+    "enterprise_value": 75306041820
   },
   "ttm": {
     "revenue": null,
-    "net_income": null,
-    "diluted_eps": 15.48,
-    "free_cash_flow": 5943000000,
-    "operating_cash_flow": 12502000000,
-    "capital_expenditure": -6559000000,
+    "net_income": 8186000000,
+    "diluted_eps": null,
+    "free_cash_flow": 7382000000,
+    "operating_cash_flow": 14060000000,
+    "capital_expenditure": -6678000000,
     "revenue_per_share": null,
-    "free_cash_flow_per_share": 11.430252668418257,
+    "free_cash_flow_per_share": 14.197900925166344,
     "net_margin": null,
-    "cash_conversion": null
+    "cash_conversion": 0.9017835328609821
   },
   "valuation_bases": {
     "revenue": {
@@ -44,14 +44,14 @@
       "per_share": 43.52843318048831
     },
     "earnings": {
-      "value": 4980000000,
-      "period": "2025-12-31",
-      "per_share": 9.57810168075432
+      "value": 8186000000,
+      "period": "ttm",
+      "per_share": 15.744245051938728
     },
     "free_cash_flow": {
-      "value": 5943000000,
+      "value": 7382000000,
       "period": "ttm",
-      "per_share": 11.430252668418257
+      "per_share": 14.197900925166344
     }
   },
   "annual": [
@@ -460,6 +460,5 @@
   },
   "data_quality": {
     "warnings": []
-  },
-  "price_refreshed_at": "2026-12-12T12:05:29.856982+00:00"
+  }
 }

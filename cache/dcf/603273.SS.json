@@ -12,36 +12,36 @@
   "sources": [
     "yfinance"
   ],
-  "fetched_at": "2026-11-29T13:35:37.814619+00:00",
+  "fetched_at": "2026-12-13T19:18:27.289893+00:00",
   "market_data": {
     "as_of": "2026-12-11",
-    "price": 14.0,
+    "price": 14,
     "shares_outstanding": 215433400,
-    "shares_source": "yfinance.fast_info",
-    "shares_kind": "current_shares_outstanding",
-    "shares_refreshed_at": "2026-12-12T12:03:26.869424+00:00",
-    "market_cap": 3016067600.0,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-12-13T19:18:27.289905+00:00",
+    "market_cap": 3016067600,
     "cash_and_short_term_investments": 684386760.38,
     "total_debt": 256510.55,
     "enterprise_value": 2331937350.17
   },
   "ttm": {
-    "revenue": 532656078.51000005,
+    "revenue": null,
     "net_income": 22310813.439999998,
     "diluted_eps": null,
     "free_cash_flow": 92207888.66,
     "operating_cash_flow": null,
     "capital_expenditure": -20084155.14,
-    "revenue_per_share": 2.4724860607036794,
+    "revenue_per_share": null,
     "free_cash_flow_per_share": 0.4280111099764475,
-    "net_margin": 0.04188596420866928,
+    "net_margin": null,
     "cash_conversion": 4.13287883509818
   },
   "valuation_bases": {
     "revenue": {
-      "value": 532656078.51000005,
-      "period": "ttm",
-      "per_share": 2.4724860607036794
+      "value": 507651623.74,
+      "period": "2025-12-31",
+      "per_share": 2.356420238180338
     },
     "earnings": {
       "value": 22310813.439999998,
@@ -218,6 +218,5 @@
     "warnings": [
       "fewer than 5 annual financial periods are available"
     ]
-  },
-  "price_refreshed_at": "2026-12-12T12:03:26.869430+00:00"
+  }
 }
