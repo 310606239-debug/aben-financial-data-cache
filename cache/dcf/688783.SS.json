@@ -1,0 +1,161 @@
+{
+  "schema_version": 3,
+  "symbol": "688783.SS",
+  "name": "Xi'an ESWIN Material Technology Co., Ltd.",
+  "exchange": "SSE",
+  "currency": "CNY",
+  "market": "CN",
+  "indexes": [
+    "csi200",
+    "csi300",
+    "csi800",
+    "star50"
+  ],
+  "sources": [
+    "yfinance"
+  ],
+  "fetched_at": "2026-12-20T10:23:19.250936+00:00",
+  "market_data": {
+    "as_of": "2026-12-18",
+    "price": 15.210000038146973,
+    "shares_outstanding": 4037800000,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-12-20T10:23:19.250948+00:00",
+    "market_cap": 61414938154.02985,
+    "cash_and_short_term_investments": 3845117132.07,
+    "total_debt": 6137211996.4,
+    "enterprise_value": 63707033018.35985
+  },
+  "ttm": {
+    "revenue": null,
+    "net_income": -28942975.76000002,
+    "diluted_eps": null,
+    "free_cash_flow": -2048135238.03,
+    "operating_cash_flow": null,
+    "capital_expenditure": -2651577699.37,
+    "revenue_per_share": null,
+    "free_cash_flow_per_share": -0.5072403878423895,
+    "net_margin": null,
+    "cash_conversion": 70.76450103173491
+  },
+  "valuation_bases": {
+    "revenue": {
+      "value": null,
+      "period": null,
+      "per_share": null
+    },
+    "earnings": {
+      "value": -28942975.76000002,
+      "period": "ttm",
+      "per_share": -0.007168006280647883
+    },
+    "free_cash_flow": {
+      "value": -2048135238.03,
+      "period": "ttm",
+      "per_share": -0.5072403878423895
+    }
+  },
+  "annual": [
+    {
+      "fiscal_year": "2025-12-31",
+      "source": "yfinance",
+      "revenue": null,
+      "net_income": -738170786.01,
+      "diluted_eps": null,
+      "diluted_shares": null,
+      "operating_cash_flow": 404695730.28,
+      "capital_expenditure": -2247394247.81,
+      "free_cash_flow": -1842698517.53,
+      "revenue_per_share": null,
+      "free_cash_flow_per_share": null,
+      "net_margin": null,
+      "cash_conversion": 2.4963037720447487,
+      "year_end_price": 23.799999237060547,
+      "price_to_earnings": null,
+      "price_to_fcf": null
+    }
+  ],
+  "historical_metrics": {
+    "available_growth_windows": {
+      "revenue": [],
+      "earnings": [],
+      "free_cash_flow": []
+    },
+    "growth": {
+      "revenue": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "free_cash_flow": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    },
+    "averages": {
+      "net_margin": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "cash_conversion": {
+        "1y": 2.4963037720447487,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_fcf": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    }
+  },
+  "calculator_contract": {
+    "forward_models": {
+      "revenue_growth": {
+        "base": "valuation_bases.revenue.per_share",
+        "margin": "user_input.net_margin",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "earnings_growth": {
+        "base": "valuation_bases.earnings.per_share",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "fcf_growth": {
+        "base": "valuation_bases.free_cash_flow.per_share",
+        "terminal_multiple": "user_input.terminal_price_to_fcf"
+      }
+    },
+    "common_user_inputs": [
+      "projection_years",
+      "growth_rate",
+      "discount_rate"
+    ],
+    "forward_output": "fair_value_per_share",
+    "reverse_output": "implied_compound_growth_rate"
+  },
+  "data_quality": {
+    "warnings": [
+      "fewer than 5 annual financial periods are available"
+    ]
+  }
+}

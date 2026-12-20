@@ -1,0 +1,159 @@
+{
+  "schema_version": 3,
+  "symbol": "688765.SS",
+  "name": "Wuhan Healthgen Biotechnology Corp.",
+  "exchange": "SSE",
+  "currency": "CNY",
+  "market": "CN",
+  "indexes": [
+    "csi1000",
+    "star100"
+  ],
+  "sources": [
+    "yfinance"
+  ],
+  "fetched_at": "2026-12-20T10:23:21.202849+00:00",
+  "market_data": {
+    "as_of": "2026-12-18",
+    "price": 35.369998931884766,
+    "shares_outstanding": 357500000,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-12-20T10:23:21.202866+00:00",
+    "market_cap": 12644774618.148804,
+    "cash_and_short_term_investments": 261339838.79,
+    "total_debt": 368575205.67,
+    "enterprise_value": 12752009985.028803
+  },
+  "ttm": {
+    "revenue": null,
+    "net_income": -141659331.29,
+    "diluted_eps": null,
+    "free_cash_flow": -830340758.57,
+    "operating_cash_flow": null,
+    "capital_expenditure": -714883106.31,
+    "revenue_per_share": null,
+    "free_cash_flow_per_share": -2.3226314925034965,
+    "net_margin": null,
+    "cash_conversion": 5.861532389067655
+  },
+  "valuation_bases": {
+    "revenue": {
+      "value": null,
+      "period": null,
+      "per_share": null
+    },
+    "earnings": {
+      "value": -141659331.29,
+      "period": "ttm",
+      "per_share": -0.39624987773426573
+    },
+    "free_cash_flow": {
+      "value": -830340758.57,
+      "period": "ttm",
+      "per_share": -2.3226314925034965
+    }
+  },
+  "annual": [
+    {
+      "fiscal_year": "2025-12-31",
+      "source": "yfinance",
+      "revenue": null,
+      "net_income": -157037347.83,
+      "diluted_eps": null,
+      "diluted_shares": null,
+      "operating_cash_flow": -128318965.38,
+      "capital_expenditure": -538058635.46,
+      "free_cash_flow": -666377600.84,
+      "revenue_per_share": null,
+      "free_cash_flow_per_share": null,
+      "net_margin": null,
+      "cash_conversion": 4.2434338712940045,
+      "year_end_price": 69.11000061035156,
+      "price_to_earnings": null,
+      "price_to_fcf": null
+    }
+  ],
+  "historical_metrics": {
+    "available_growth_windows": {
+      "revenue": [],
+      "earnings": [],
+      "free_cash_flow": []
+    },
+    "growth": {
+      "revenue": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "free_cash_flow": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    },
+    "averages": {
+      "net_margin": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "cash_conversion": {
+        "1y": 4.2434338712940045,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_fcf": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    }
+  },
+  "calculator_contract": {
+    "forward_models": {
+      "revenue_growth": {
+        "base": "valuation_bases.revenue.per_share",
+        "margin": "user_input.net_margin",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "earnings_growth": {
+        "base": "valuation_bases.earnings.per_share",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "fcf_growth": {
+        "base": "valuation_bases.free_cash_flow.per_share",
+        "terminal_multiple": "user_input.terminal_price_to_fcf"
+      }
+    },
+    "common_user_inputs": [
+      "projection_years",
+      "growth_rate",
+      "discount_rate"
+    ],
+    "forward_output": "fair_value_per_share",
+    "reverse_output": "implied_compound_growth_rate"
+  },
+  "data_quality": {
+    "warnings": [
+      "fewer than 5 annual financial periods are available"
+    ]
+  }
+}

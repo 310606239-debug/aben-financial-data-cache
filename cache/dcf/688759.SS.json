@@ -1,0 +1,158 @@
+{
+  "schema_version": 3,
+  "symbol": "688759.SS",
+  "name": "BeBetter Med Inc.",
+  "exchange": "SSE",
+  "currency": "CNY",
+  "market": "CN",
+  "indexes": [
+    "csi1000"
+  ],
+  "sources": [
+    "yfinance"
+  ],
+  "fetched_at": "2026-12-20T10:22:03.524270+00:00",
+  "market_data": {
+    "as_of": "2026-12-18",
+    "price": 14.479999542236328,
+    "shares_outstanding": 450036657,
+    "shares_source": "yfinance.balance_sheet",
+    "shares_kind": "ordinary_shares_or_latest_diluted_average_shares",
+    "shares_refreshed_at": "2026-12-20T10:22:03.524284+00:00",
+    "market_cap": 6516530587.349567,
+    "cash_and_short_term_investments": 1450199307.84,
+    "total_debt": 3120002.1,
+    "enterprise_value": 5069451281.609568
+  },
+  "ttm": {
+    "revenue": null,
+    "net_income": -197630439.04000002,
+    "diluted_eps": null,
+    "free_cash_flow": -201220648.14,
+    "operating_cash_flow": null,
+    "capital_expenditure": -58014271.5,
+    "revenue_per_share": null,
+    "free_cash_flow_per_share": -0.4471205734247555,
+    "net_margin": null,
+    "cash_conversion": 1.0181662759918948
+  },
+  "valuation_bases": {
+    "revenue": {
+      "value": null,
+      "period": null,
+      "per_share": null
+    },
+    "earnings": {
+      "value": -197630439.04000002,
+      "period": "ttm",
+      "per_share": -0.43914298083500347
+    },
+    "free_cash_flow": {
+      "value": -201220648.14,
+      "period": "ttm",
+      "per_share": -0.4471205734247555
+    }
+  },
+  "annual": [
+    {
+      "fiscal_year": "2025-12-31",
+      "source": "yfinance",
+      "revenue": null,
+      "net_income": -154016445.24,
+      "diluted_eps": null,
+      "diluted_shares": null,
+      "operating_cash_flow": -102492266.01,
+      "capital_expenditure": -10657644.47,
+      "free_cash_flow": -113149910.48,
+      "revenue_per_share": null,
+      "free_cash_flow_per_share": null,
+      "net_margin": null,
+      "cash_conversion": 0.7346612259728583,
+      "year_end_price": 29.059999465942383,
+      "price_to_earnings": null,
+      "price_to_fcf": null
+    }
+  ],
+  "historical_metrics": {
+    "available_growth_windows": {
+      "revenue": [],
+      "earnings": [],
+      "free_cash_flow": []
+    },
+    "growth": {
+      "revenue": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "free_cash_flow": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    },
+    "averages": {
+      "net_margin": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "cash_conversion": {
+        "1y": 0.7346612259728583,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_earnings": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      },
+      "price_to_fcf": {
+        "1y": null,
+        "3y": null,
+        "5y": null,
+        "10y": null
+      }
+    }
+  },
+  "calculator_contract": {
+    "forward_models": {
+      "revenue_growth": {
+        "base": "valuation_bases.revenue.per_share",
+        "margin": "user_input.net_margin",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "earnings_growth": {
+        "base": "valuation_bases.earnings.per_share",
+        "terminal_multiple": "user_input.terminal_pe"
+      },
+      "fcf_growth": {
+        "base": "valuation_bases.free_cash_flow.per_share",
+        "terminal_multiple": "user_input.terminal_price_to_fcf"
+      }
+    },
+    "common_user_inputs": [
+      "projection_years",
+      "growth_rate",
+      "discount_rate"
+    ],
+    "forward_output": "fair_value_per_share",
+    "reverse_output": "implied_compound_growth_rate"
+  },
+  "data_quality": {
+    "warnings": [
+      "fewer than 5 annual financial periods are available"
+    ]
+  }
+}

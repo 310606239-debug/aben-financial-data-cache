@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T19:11:48.345132+00:00",
+  "generated_at": "2026-12-20T10:13:53.627598+00:00",
   "indexes": [
     {
       "id": "sp500",
@@ -103,10 +103,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -343,7 +339,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -540,7 +535,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -554,7 +548,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -612,7 +605,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi300",
         "csi800",
         "csi_all"
@@ -682,6 +674,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -933,7 +926,6 @@
       "market": "CN",
       "indexes": [
         "csi100",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -1032,6 +1024,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -1276,7 +1269,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -1625,8 +1617,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -2179,9 +2170,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -2493,7 +2481,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -2520,7 +2509,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -2677,7 +2665,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -2802,7 +2789,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -3570,8 +3558,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -3866,7 +3853,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -4483,8 +4469,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -4554,6 +4538,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -4608,7 +4593,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -5002,6 +4986,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -5059,7 +5046,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -5390,8 +5376,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -5800,7 +5785,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -5833,6 +5817,20 @@
       "enabled": true
     },
     {
+      "symbol": "001248.SZ",
+      "source_symbol": "001248",
+      "name": "China Resources New Energy Holdings Company Limited",
+      "local_name": "华润新能源",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi300",
+        "csi800"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "001255.SZ",
       "source_symbol": "001255",
       "name": "ZHEJIANG BOFAY ELECTRIC CO.,LTD.",
@@ -5855,6 +5853,20 @@
       "market": "CN",
       "indexes": [
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "001257.SZ",
+      "source_symbol": "001257",
+      "name": "Luoyang Shenglong Mining Group Co., Ltd.",
+      "local_name": "盛龙股份",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi500",
+        "csi800"
       ],
       "enabled": true
     },
@@ -5950,6 +5962,19 @@
       "market": "CN",
       "indexes": [
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "001270.SZ",
+      "source_symbol": "001270",
+      "name": "Zhejiang Chengchang Technology Co., Ltd.",
+      "local_name": "铖昌科技",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -6211,7 +6236,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -6573,6 +6599,19 @@
       "enabled": true
     },
     {
+      "symbol": "001365.SZ",
+      "source_symbol": "001365",
+      "name": "Tianhai Auto Electronics Group Co., Ltd.",
+      "local_name": "天海电子",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "001366.SZ",
       "source_symbol": "001366",
       "name": "Boen Group CO., LTD.",
@@ -6703,7 +6742,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -6788,9 +6826,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -6820,6 +6855,20 @@
       "indexes": [
         "csi2000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "001399.SZ",
+      "source_symbol": "001399",
+      "name": "HKC Corporation Limited",
+      "local_name": "惠科股份",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi300",
+        "csi800"
       ],
       "enabled": true
     },
@@ -7021,7 +7070,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi100",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -7501,7 +7552,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -7559,6 +7609,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi300",
         "csi800",
         "csi_all"
@@ -7826,7 +7877,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -7913,6 +7963,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -8161,7 +8214,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -8398,7 +8450,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -8455,7 +8506,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -8469,6 +8519,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -8834,6 +8887,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -9143,6 +9199,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -9323,7 +9380,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -9833,6 +9889,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -10357,7 +10415,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -10441,7 +10500,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -11576,6 +11634,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -11642,7 +11702,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
+        "csi100",
         "csi300",
         "csi800",
         "csi_all"
@@ -12005,8 +12065,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -12146,7 +12205,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -12218,7 +12276,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -12334,6 +12393,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -12347,6 +12407,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -12644,7 +12705,6 @@
       "market": "CN",
       "indexes": [
         "csi100",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -12903,7 +12963,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -12986,6 +13047,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -13126,8 +13188,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -13616,6 +13677,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -14019,8 +14081,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -14160,6 +14221,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -14612,7 +14675,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -14738,6 +14802,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -14823,6 +14888,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi_all"
       ],
       "enabled": true
@@ -15446,6 +15512,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -15600,7 +15667,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -15726,7 +15792,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -16845,7 +16910,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -16973,8 +17037,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -17453,7 +17515,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -17731,7 +17792,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -18001,7 +18061,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -18240,6 +18299,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -18393,6 +18453,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -18462,6 +18523,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -18518,6 +18580,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -18574,8 +18637,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -18851,7 +18913,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -19963,7 +20024,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -20092,7 +20152,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -20252,7 +20311,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi100",
         "csi300",
         "csi800",
         "csi_all"
@@ -20437,7 +20495,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -20658,8 +20715,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -20896,9 +20952,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -21041,7 +21094,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -21070,8 +21122,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -21113,6 +21163,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -21185,8 +21236,7 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true,
@@ -21215,8 +21265,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -21543,6 +21592,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -22043,8 +22093,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -22390,8 +22438,7 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -22784,7 +22831,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -22980,6 +23026,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -23405,7 +23452,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -23619,7 +23665,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -24157,7 +24202,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -24229,9 +24273,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -24618,7 +24659,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -25033,8 +25073,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -25223,6 +25261,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -25279,7 +25318,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -25688,7 +25726,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -26358,7 +26395,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -26605,7 +26641,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -26688,7 +26723,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -27026,8 +27062,7 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -27610,7 +27645,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -27666,8 +27702,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -27698,7 +27733,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -27797,7 +27831,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -28036,7 +28069,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -28427,8 +28459,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -28699,8 +28730,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -28810,6 +28839,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -28864,6 +28895,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -29058,7 +29090,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -29391,7 +29422,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -29696,8 +29726,7 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -29740,6 +29769,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -29821,7 +29851,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -29849,6 +29878,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -30040,7 +30070,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -30252,7 +30283,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -30570,8 +30600,7 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -30656,6 +30685,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -30933,7 +30963,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -31334,8 +31363,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -31570,6 +31598,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -31626,6 +31655,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -31919,7 +31950,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -32985,6 +33015,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -33080,6 +33111,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -33175,7 +33207,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -33486,6 +33517,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -33665,6 +33697,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -33707,7 +33740,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -34080,6 +34112,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -34285,7 +34318,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -34467,7 +34501,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -34496,7 +34529,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi1000",
         "csi_all"
       ],
       "enabled": true,
@@ -34741,9 +34773,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true,
@@ -35023,7 +35052,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -35233,6 +35261,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -35300,6 +35329,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -35497,7 +35527,6 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -35651,6 +35680,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -35884,6 +35914,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -35898,7 +35929,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -36065,6 +36095,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -36149,6 +36180,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -36232,7 +36264,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -36745,6 +36778,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -36968,7 +37002,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -37105,7 +37140,8 @@
       "market": "CN",
       "indexes": [
         "chinext",
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -37137,6 +37173,19 @@
       "indexes": [
         "csi2000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "301531.SZ",
+      "source_symbol": "301531",
+      "name": "Shandong Chunguang Technology Group Co., Ltd.",
+      "local_name": "春光集团",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -37291,7 +37340,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -37504,6 +37552,19 @@
       "enabled": true
     },
     {
+      "symbol": "301583.SZ",
+      "source_symbol": "301583",
+      "name": "Tolerance Technology (Jiangsu) Co., Ltd.",
+      "local_name": "托伦斯",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "301584.SZ",
       "source_symbol": "301584",
       "name": "Shanghai C&D INNOSTIC Medical Technology Group Co.,Ltd.",
@@ -37622,7 +37683,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -37669,6 +37729,19 @@
       "enabled": true
     },
     {
+      "symbol": "301599.SZ",
+      "source_symbol": "301599",
+      "name": "Wuxi Rich Intelligent Equipment Co., Ltd.",
+      "local_name": "理奇智能",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "301600.SZ",
       "source_symbol": "301600",
       "name": "Flaircomm Microelectronics, Inc.",
@@ -37704,7 +37777,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -37861,7 +37933,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -37945,7 +38016,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -38074,6 +38144,19 @@
       "enabled": true
     },
     {
+      "symbol": "301669.SZ",
+      "source_symbol": "301669",
+      "name": "Hangzhou Gold Electronic Equipment Co.,Ltd.",
+      "local_name": "高特电子",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "301678.SZ",
       "source_symbol": "301678",
       "name": "HENGHUI Technology Corporation Limited",
@@ -38088,6 +38171,19 @@
       "enabled": true
     },
     {
+      "symbol": "301682.SZ",
+      "source_symbol": "301682",
+      "name": "Chengdu Hongming Electronics Co., Ltd.",
+      "local_name": "宏明电子",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "301687.SZ",
       "source_symbol": "301687",
       "name": "Suzhou Xinguangyi Electronics Co., Ltd.",
@@ -38098,6 +38194,19 @@
       "indexes": [
         "csi2000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "301696.SZ",
+      "source_symbol": "301696",
+      "name": "Nanchang Sanrui Intelligence Technology Co., Ltd.",
+      "local_name": "三瑞智能",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -38302,6 +38411,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -38348,6 +38458,7 @@
       "market": "CN",
       "indexes": [
         "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -38501,6 +38612,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi300",
         "csi800",
         "csi_all",
@@ -38657,8 +38769,7 @@
       "indexes": [
         "csi300",
         "csi800",
-        "csi_all",
-        "sse50"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -38768,7 +38879,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -38797,8 +38907,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -38813,8 +38922,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -38982,8 +39090,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -39059,6 +39166,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -39229,6 +39338,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -39888,10 +39998,12 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi200",
         "csi300",
         "csi800",
-        "csi_all"
+        "csi_all",
+        "sse50"
       ],
       "enabled": true
     },
@@ -39960,7 +40072,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
+        "csi100",
         "csi300",
         "csi800",
         "csi_all",
@@ -40090,7 +40202,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -40510,6 +40621,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -40620,7 +40734,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -41098,7 +41211,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -41989,6 +42101,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -42202,7 +42315,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -42230,7 +42342,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -42860,7 +42971,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -43015,9 +43125,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -43332,6 +43439,7 @@
       "market": "CN",
       "indexes": [
         "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -43360,6 +43468,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -43432,7 +43541,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -43572,8 +43680,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -43699,6 +43806,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -43758,7 +43867,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -43802,9 +43910,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -43945,8 +44050,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -44411,7 +44515,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -44536,8 +44639,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -45302,7 +45403,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -45610,6 +45712,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -45666,10 +45769,10 @@
       "market": "CN",
       "indexes": [
         "csi100",
+        "csi200",
         "csi300",
         "csi800",
-        "csi_all",
-        "sse50"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -45696,8 +45799,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -45711,8 +45813,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -45781,7 +45881,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -45837,6 +45936,19 @@
       "indexes": [
         "csi1000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "600777.SS",
+      "source_symbol": "600777",
+      "name": "XINCHAO ENERGY Corporation Limited",
+      "local_name": "新潮能源",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -46199,8 +46311,7 @@
       "indexes": [
         "csi300",
         "csi800",
-        "csi_all",
-        "sse50"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -46309,8 +46420,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -46571,8 +46681,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -46867,7 +46976,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -46982,8 +47092,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -47158,7 +47266,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -47319,8 +47428,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -47424,8 +47532,7 @@
       "indexes": [
         "csi300",
         "csi800",
-        "csi_all",
-        "sse50"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -47508,7 +47615,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -47623,7 +47729,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -47904,8 +48009,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi100",
         "csi_all"
       ],
       "enabled": true
@@ -47922,7 +48026,8 @@
         "csi100",
         "csi300",
         "csi800",
-        "csi_all"
+        "csi_all",
+        "sse50"
       ],
       "enabled": true
     },
@@ -48166,6 +48271,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -48256,8 +48362,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -48285,8 +48390,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -48357,8 +48461,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -48695,8 +48798,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -48740,7 +48842,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -48755,6 +48858,7 @@
       "market": "CN",
       "indexes": [
         "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -48800,8 +48904,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -48948,6 +49051,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -48991,8 +49097,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -49077,7 +49181,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -49210,6 +49315,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -49432,6 +49538,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -49852,7 +49959,6 @@
       "market": "CN",
       "indexes": [
         "csi100",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -49899,8 +50005,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -50034,6 +50139,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -50065,8 +50171,7 @@
       "indexes": [
         "csi300",
         "csi800",
-        "csi_all",
-        "sse50"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -50681,9 +50786,11 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
-        "csi_all"
+        "csi_all",
+        "sse50"
       ],
       "enabled": true
     },
@@ -50728,8 +50835,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all"
       ],
@@ -50804,6 +50910,7 @@
       "market": "CN",
       "indexes": [
         "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -51001,6 +51108,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi500",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -51071,8 +51180,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -51218,8 +51325,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -51346,6 +51451,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -51679,6 +51785,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -51941,7 +52048,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -52009,6 +52115,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -52078,6 +52185,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -52587,7 +52695,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -52670,6 +52777,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -53403,6 +53511,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -53622,6 +53731,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -53938,6 +54048,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -54114,7 +54227,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all"
       ],
@@ -54219,6 +54333,21 @@
       "indexes": [
         "csi1000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "603268.SS",
+      "source_symbol": "603268",
+      "name": "Hengli Shipbuilding Heavy Industry Co.,Ltd.",
+      "local_name": "恒力重工",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi200",
+        "csi300",
+        "csi800"
       ],
       "enabled": true
     },
@@ -55063,8 +55192,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -55311,9 +55439,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -55523,9 +55648,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -55553,7 +55675,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -55609,7 +55730,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -55623,8 +55743,20 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "603407.SS",
+      "source_symbol": "603407",
+      "name": "Changyu Holding Group Co., Ltd.",
+      "local_name": "长裕集团",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -55693,6 +55825,19 @@
       "indexes": [
         "csi2000",
         "csi_all"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "603435.SS",
+      "source_symbol": "603435",
+      "name": "Quanzhou Jiadeli Electronics Material Co., Ltd.",
+      "local_name": "嘉德利",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
       ],
       "enabled": true
     },
@@ -55873,7 +56018,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -56208,7 +56353,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -56361,8 +56505,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all"
       ],
       "enabled": true
@@ -56447,6 +56589,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -56643,6 +56786,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -56699,6 +56843,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -58038,6 +58183,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -58162,8 +58308,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -58231,7 +58376,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -58367,6 +58511,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -58422,7 +58567,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -58602,6 +58746,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -58851,6 +58996,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -59154,7 +59300,6 @@
       "market": "CN",
       "indexes": [
         "csi100",
-        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -59227,6 +59372,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -59422,7 +59568,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -60316,6 +60461,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -60619,6 +60765,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -60675,6 +60822,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
         "csi300",
         "csi800",
         "csi_all"
@@ -60718,7 +60866,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -60988,8 +61135,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all",
         "star50"
@@ -61225,6 +61371,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -61240,8 +61387,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -61431,7 +61577,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -61503,6 +61650,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -61610,8 +61758,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -61712,6 +61859,7 @@
         "csi300",
         "csi800",
         "csi_all",
+        "sse50",
         "star50"
       ],
       "enabled": true
@@ -62175,7 +62323,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi100",
+        "csi200",
         "csi300",
         "csi800",
         "csi_all",
@@ -62250,8 +62398,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -62305,7 +62452,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all",
         "star50"
@@ -62352,6 +62500,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -62548,7 +62697,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -62563,6 +62713,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -62577,7 +62728,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -62591,7 +62741,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -62663,8 +62814,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -62862,7 +63012,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star50"
+        "star100"
       ],
       "enabled": true
     },
@@ -62903,9 +63053,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
-        "csi_all"
+        "csi_all",
+        "star50"
       ],
       "enabled": true
     },
@@ -63221,8 +63370,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -63252,7 +63400,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star100"
+        "star50"
       ],
       "enabled": true
     },
@@ -63407,7 +63555,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star50"
+        "star100"
       ],
       "enabled": true
     },
@@ -63490,7 +63638,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star50"
+        "star100"
       ],
       "enabled": true
     },
@@ -63645,7 +63793,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -63659,6 +63806,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -63817,6 +63965,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all",
         "star50"
       ],
@@ -63904,6 +64055,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -63918,6 +64070,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -64030,6 +64183,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -64462,8 +64616,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all",
         "star50"
@@ -64521,6 +64674,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -64591,7 +64745,8 @@
       "indexes": [
         "csi500",
         "csi800",
-        "csi_all"
+        "csi_all",
+        "star50"
       ],
       "enabled": true
     },
@@ -64774,8 +64929,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -64989,7 +65143,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all",
         "star50"
@@ -65172,7 +65327,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all",
         "star50"
@@ -65189,7 +65345,8 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all"
+        "csi_all",
+        "star100"
       ],
       "enabled": true
     },
@@ -65441,8 +65598,7 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all",
-        "star100"
+        "csi_all"
       ],
       "enabled": true
     },
@@ -65670,6 +65826,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -65698,7 +65855,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -65712,7 +65868,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -65883,7 +66040,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -66061,8 +66219,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
         "csi_all",
         "star50"
       ],
@@ -66077,8 +66233,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi200",
-        "csi300",
+        "csi500",
         "csi800",
         "csi_all",
         "star50"
@@ -66221,9 +66376,11 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all",
+        "sse50",
         "star50"
       ],
       "enabled": true
@@ -66322,6 +66479,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi100",
         "csi200",
         "csi300",
         "csi800",
@@ -66479,7 +66637,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -66494,8 +66653,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
-        "csi800",
+        "csi1000",
         "csi_all",
         "star100"
       ],
@@ -66556,6 +66714,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "csi_all",
         "star50"
       ],
@@ -66650,6 +66811,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -66724,7 +66886,8 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all"
+        "csi_all",
+        "star100"
       ],
       "enabled": true
     },
@@ -66737,7 +66900,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -67357,7 +67521,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star50"
+        "star100"
       ],
       "enabled": true
     },
@@ -67405,12 +67569,13 @@
     {
       "symbol": "688603.SS",
       "source_symbol": "688603",
-      "name": "Guangdong Skychem Technology Co., Ltd.",
+      "name": "Skychem Technology Co., Ltd.",
       "local_name": "天承科技",
       "exchange": "SSE",
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -67662,6 +67827,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -67690,7 +67856,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -67735,7 +67902,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
+        "csi500",
+        "csi800",
         "csi_all",
         "star100"
       ],
@@ -67804,7 +67972,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -67847,7 +68014,8 @@
       "market": "CN",
       "indexes": [
         "csi1000",
-        "csi_all"
+        "csi_all",
+        "star100"
       ],
       "enabled": true
     },
@@ -67914,7 +68082,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -67956,6 +68123,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -68402,7 +68570,8 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi500",
+        "csi200",
+        "csi300",
         "csi800",
         "csi_all",
         "star50"
@@ -68620,6 +68789,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
         "star50"
       ],
       "enabled": true
@@ -68687,6 +68859,7 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
+        "csi1000",
         "csi2000",
         "csi_all"
       ],
@@ -68707,6 +68880,33 @@
       "enabled": true
     },
     {
+      "symbol": "688759.SS",
+      "source_symbol": "688759",
+      "name": "BeBetter Med Inc.",
+      "local_name": "必贝特",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "688765.SS",
+      "source_symbol": "688765",
+      "name": "Wuhan Healthgen Biotechnology Corp.",
+      "local_name": "禾元生物",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi1000",
+        "star100"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "688766.SS",
       "source_symbol": "688766",
       "name": "Puya Semiconductor (Shanghai) Co., Ltd.",
@@ -68715,9 +68915,9 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
-        "csi_all",
-        "star100"
+        "csi500",
+        "csi800",
+        "csi_all"
       ],
       "enabled": true
     },
@@ -68787,7 +68987,6 @@
       "currency": "CNY",
       "market": "CN",
       "indexes": [
-        "csi1000",
         "csi_all"
       ],
       "enabled": true
@@ -68836,6 +69035,22 @@
         "csi1000",
         "csi_all",
         "star100"
+      ],
+      "enabled": true
+    },
+    {
+      "symbol": "688783.SS",
+      "source_symbol": "688783",
+      "name": "Xi'an ESWIN Material Technology Co., Ltd.",
+      "local_name": "西安奕材",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "csi200",
+        "csi300",
+        "csi800",
+        "star50"
       ],
       "enabled": true
     },
@@ -69007,6 +69222,19 @@
       "enabled": true
     },
     {
+      "symbol": "688825.SS",
+      "source_symbol": "688825",
+      "name": "CXMT Corporation",
+      "local_name": "长鑫科技",
+      "exchange": "SSE",
+      "currency": "CNY",
+      "market": "CN",
+      "indexes": [
+        "star50"
+      ],
+      "enabled": true
+    },
+    {
       "symbol": "688981.SS",
       "source_symbol": "688981",
       "name": "Semiconductor Manufacturing International Corporation",
@@ -69036,7 +69264,7 @@
         "csi500",
         "csi800",
         "csi_all",
-        "star50"
+        "star100"
       ],
       "enabled": true
     },
